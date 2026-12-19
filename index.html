@@ -491,9 +491,9 @@
 
         <!-- РУССКАЯ ВЕРСИЯ -->
         <div id="content-ru" class="lang-section active">
-            <a href="https://t.me/prometheus_privat" onclick="trackAction('Клик: Написать в шапке'); contactFounder('Здравствуйте! Пишу из мини-приложения Prometheus Privat Club.'); return false;" class="founder-top-bar">
+            <a href="https://t.me/prometheus_privat" onclick="contactAdmin('Здравствуйте! Пишу вам из мини-приложения Prometheus Privat Club.'); return false;" class="founder-top-bar">
                 <div class="founder-top-left">
-                    <img src="prometheus_privat_club_app_icon_1024.png" alt="Константин" class="founder-mini-avatar">
+                    <img src="prometheus_privat_club_app_icon_1024.png" onerror="this.onerror=null;this.src='prometheus_privat_club_app_icon-_1024.png';" alt="Prometheus" class="founder-mini-avatar">
                     <div class="founder-top-text">
                         <span class="founder-top-name">Константин • Founder</span>
                         <span class="founder-top-role">@prometheus_privat</span>
@@ -623,4 +623,772 @@
                         <div class="profile-avatar-box"><svg viewBox="0 0 24 24"><path d="M12 2a6 6 0 0 0-6 6c0 3.31 2.69 6 6 6s6-2.69 6-6a6 6 0 0 0-6-6zm0 10a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm-1 5v2H9v2h2v2h2v-2h2v-2h-2v-2h-2z"/></svg></div>
                         <div class="profile-info">
                             <div class="profile-title">Злата • Анкета #12</div>
-                            <div class
+                            <div class="profile-meta">25 лет • Вена</div>
+                            <p class="profile-desc">Цель: гармония, путешествия, поддержка.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-secondary" onclick="toggleForm('form-lady-ru')" style="margin-top: 10px;">Подать свою заявку резидента</button>
+
+                <!-- ПОДРОБНАЯ ФОРМА АНКЕТЫ ДЛЯ ДЕВУШЕК -->
+                <div id="form-lady-ru" class="apply-form">
+                    <h3 style="color: #d4af37; font-size: 14px; margin-top: 0; margin-bottom: 12px;">✨ Анкета резидента (Леди)</h3>
+                    
+                    <div class="form-group">
+                        <label>1. Имя и Возраст:</label>
+                        <input type="text" class="form-control" name="name_age" placeholder="Например: Анастасия, 24">
+                    </div>
+                    <div class="form-group">
+                        <label>2. Город / Локация:</label>
+                        <input type="text" class="form-control" name="city" placeholder="Москва, Вена, Пхукет, Бангкок...">
+                    </div>
+                    <div class="form-group">
+                        <label>3. Цель знакомства (отметьте нужное):</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Серьезные отношения"> Серьезные отношения</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Чтобы мужчина обеспечивал"> Чтобы мужчина обеспечивал</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Совместные путешествия"> Совместные путешествия</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Только секс / Свободные встречи"> Только секс / Свободные встречи</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>4. Желаемый доход мужчины (от скольки, в евро):</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="От 5 000 € / мес"> От 5 000 € / мес</label>
+                            <label class="checkbox-label"><input type="checkbox" value="От 10 000 € / мес"> От 10 000 € / мес</label>
+                            <label class="checkbox-label"><input type="checkbox" value="От 20 000 € / мес и выше"> От 20 000 € / мес и выше</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>5. Род занятий мужчины (предпочтения):</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Владелец бизнеса / Предприниматель"> Владелец бизнеса / Предприниматель</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Инвестор / Рентье"> Инвестор / Рентье</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Топ-менеджер / IT / Крипто"> Топ-менеджер / IT / Крипто</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>6. Ваша комплекция и параметры (рост/вес):</label>
+                        <div class="checkbox-group" style="margin-bottom: 6px;">
+                            <label class="checkbox-label"><input type="checkbox" value="Спортивная / стройная"> Спортивная / стройная</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Фигуристая"> Фигуристая</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Кругленькая"> Кругленькая</label>
+                        </div>
+                        <input type="text" class="form-control" placeholder="Рост, вес (например: 170 см, 54 кг)">
+                    </div>
+                    <div class="form-group">
+                        <label>7. Наличие у вас детей и отношение к детям партнера:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Детей нет"> У меня нет детей</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Есть дети"> У меня есть дети</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Мужчина строго без детей"> Мужчина строго без детей</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Не против детей у мужчины"> Не против детей у мужчины</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>8. Готовность к поездкам / переезду:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Готова вылететь на 1-2 недели"> Готова вылететь на 1-2 недели (Пхукет, Бангкок, Вена)</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Готова к переезду"> Готова к релокации / переезду</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>9. Предпочитаемый способ связи:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Telegram"> Telegram</label>
+                            <label class="checkbox-label"><input type="checkbox" value="WhatsApp"> WhatsApp</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Viber"> Viber</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>10. Ваш номер телефона (для WhatsApp/Viber) или @username:</label>
+                        <input type="tel" class="form-control" name="contact" placeholder="+7 / +66 / +43 ... или @username">
+                    </div>
+                    <div class="form-group">
+                        <label>11. Загрузить фотографии (до 3-х шт.):</label>
+                        <input type="file" class="form-control" accept="image/*" multiple>
+                        <div class="photo-note">* Выберите фото. После нажатия кнопки ниже ваша анкета сразу появится в каталоге и откроется чат @prometheus_privat для отправки фотографий.</div>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="submitApplication('form-lady-ru', 'lady', 'Анкета Леди')">Отправить в @prometheus_privat и опубликовать</button>
+                </div>
+            </div>
+
+            <!-- КАТАЛОГ РЕЗИДЕНТОВ (На фоне IMG_3392.jpeg) -->
+            <div class="card card-catalog-gents">
+                <h2>
+                    <svg class="icon-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/>
+                    </svg>
+                    Каталог резидентов (Бизнесмены)
+                </h2>
+                <p>Закрытая база предпринимателей и инвесторов (силуэты без лиц, доход и цели).</p>
+                <span class="locations-tag">📍 Локации: Россия, Украина, Вена, Пхукет, Бангкок, Бургас</span>
+
+                <button class="btn btn-primary" id="btn-gentlemen-count-ru" onclick="toggleCatalog('gentlemen-list-ru')">Смотреть анкеты мужчин (11)</button>
+
+                <!-- Выпадающий список всех анкет мужчин (включая Антона #11) -->
+                <div id="gentlemen-list-ru" class="catalog-list">
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #01 (Александр, 38, Пхукет / Москва)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Александр • Анкета #01</div>
+                            <div class="profile-meta">38 лет • Пхукет / Москва</div>
+                            <p class="profile-desc">Сфера: недвижимость, IT. Ищет спутницу на 1-2 недели в Бангкок / Пхукет.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #02 (Максим, 42, Вена / Киев)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Максим • Анкета #02</div>
+                            <div class="profile-meta">42 года • Вена / Киев</div>
+                            <p class="profile-desc">Сфера: международная торговля, финансы. Разведен. Ищет постоянную спутницу жизни.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #03 (Дмитрий, 35, Бангкок / Бургас)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Дмитрий • Анкета #03</div>
+                            <div class="profile-meta">35 лет • Бангкок / Бургас</div>
+                            <p class="profile-desc">Сфера: активы, производство. Ищет эффектную спутницу на закрытые мероприятия.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #04 (Сергей, 40, Пхукет)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Сергей • Анкета #04</div>
+                            <div class="profile-meta">40 лет • Пхукет</div>
+                            <p class="profile-desc">Сфера: яхтинг, инвестиции. Ищет постоянную спутницу на длительный срок.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #05 (Андрей, 45, Вена)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Андрей • Анкета #05</div>
+                            <div class="profile-meta">45 лет • Вена</div>
+                            <p class="profile-desc">Сфера: консалтинг, финансы. Ищет партнершу для путешествий по Европе.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #06 (Игорь, 39, Москва / Бангкок)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Игорь • Анкета #06</div>
+                            <div class="profile-meta">39 лет • Москва / Бангкок</div>
+                            <p class="profile-desc">Сфера: технологии, венчуры. Формат: конфиденциальные встречи и поездки.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #07 (Артем, 36, Бургас / Киев)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Артем • Анкета #07</div>
+                            <div class="profile-meta">36 лет • Бургас / Киев</div>
+                            <p class="profile-desc">Сфера: строительство, девелопмент. Ищет спутницу для жизни и отдыха.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #08 (Владимир, 44, Пхукет / Вена)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Владимир • Анкета #08</div>
+                            <div class="profile-meta">44 года • Пхукет / Вена</div>
+                            <p class="profile-desc">Сфера: международный бизнес. Ищет гармоничный союз с полным обеспечением.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #09 (Павел, 37, Москва)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Павел • Анкета #09</div>
+                            <div class="profile-meta">37 лет • Москва</div>
+                            <p class="profile-desc">Сфера: инвестиции. Формат встреч: на длительный срок.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfile('Анкета Джентльмена #10 (Роман, 41, Бангкок / Пхукет)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Роман • Анкета #10</div>
+                            <div class="profile-meta">41 год • Бангкок / Пхукет</div>
+                            <p class="profile-desc">Сфера: трейдинг. Ищет яркую спутницу на неделю-две в Таиланд.</p>
+                        </div>
+                    </div>
+                    <!-- Добавленная анкета Антона #11 -->
+                    <div class="profile-card new-added" onclick="requestProfile('Анкета Джентльмена #11 (Антон, Пхукет / Бангкок)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Антон • Анкета #11</div>
+                            <div class="profile-meta">Резидент клуба • Пхукет / Бангкок</div>
+                            <p class="profile-desc">Сфера: с бизнесом / работой. Без детей. Формат: на короткий срок или взять спутницу в поездку (Бангкок, Пхукет на 1-2 недели). Предпочтения: фигуристая.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-secondary" onclick="toggleForm('form-gentleman-ru')" style="margin-top: 10px;">Заполнить анкету резидента</button>
+
+                <!-- ФОРМА АНКЕТЫ ДЛЯ МУЖЧИН -->
+                <div id="form-gentleman-ru" class="apply-form">
+                    <h3 style="color: #d4af37; font-size: 14px; margin-top: 0; margin-bottom: 12px;">💼 Анкета резидента (Джентльмен)</h3>
+                    
+                    <div class="form-group">
+                        <label>1. Имя и Возраст:</label>
+                        <input type="text" class="form-control" name="name_age" placeholder="Например: Антон, 38">
+                    </div>
+                    <div class="form-group">
+                        <label>2. Город / Локация:</label>
+                        <input type="text" class="form-control" name="city" placeholder="Пхукет, Бангкок, Вена, Москва...">
+                    </div>
+                    <div class="form-group">
+                        <label>3. Семейный статус и желаемая роль спутницы:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Разведен / Свободен"> Разведен / Свободен</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Женат"> Женат</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Ищу девушку в статусе любовницы"> Ищу девушку в статусе любовницы</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Ищу в статусе жены и партнерши"> Ищу в статусе жены и партнерши</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>4. Дети:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Без детей"> Без детей</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Есть дети"> Есть дети</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Девушка строго без детей"> Девушка строго без детей</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Девушка может быть с детьми"> Девушка может быть с детьми</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>5. Занятость / Сфера:</label>
+                        <div class="checkbox-group" style="margin-bottom: 6px;">
+                            <label class="checkbox-label"><input type="checkbox" value="С бизнесом / работой"> С бизнесом / работой</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Инвестор / Рентье"> Инвестор / Рентье</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Девушка с работой"> Девушка должна быть с работой</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Готов полностью обеспечивать"> Девушка без работы (готов обеспечивать)</label>
+                        </div>
+                        <input type="text" class="form-control" placeholder="Ваша сфера бизнеса и примерный доход в €">
+                    </div>
+                    <div class="form-group">
+                        <label>6. Формат встреч:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="На одну ночь / короткий срок"> На одну ночь / короткий срок</label>
+                            <label class="checkbox-label"><input type="checkbox" value="На длительный срок (постоянная спутница)"> На длительный срок (постоянная спутница)</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Взять спутницу в поездку (Бангкок, Пхукет на 1-2 недели)"> Взять спутницу на мероприятие / в поездку (в Бангкок, на Пхукет на 1-2 недели)</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>7. Предпочтения по комплекции:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Фигуристая"> Фигуристая</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Кругленькая"> Кругленькая</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Спортивная / стройная"> Спортивная / стройная</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>8. Предпочитаемый способ связи:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Telegram"> Telegram</label>
+                            <label class="checkbox-label"><input type="checkbox" value="WhatsApp"> WhatsApp</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Viber"> Viber</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>9. Ваш номер телефона (для WhatsApp/Viber) или @username в Telegram:</label>
+                        <input type="tel" class="form-control" name="contact" placeholder="+7 / +66 / +43 ... или @username">
+                    </div>
+                    <div class="form-group">
+                        <label>10. Загрузить фотографии (до 3-х шт.):</label>
+                        <input type="file" class="form-control" accept="image/*" multiple>
+                        <div class="photo-note">* Выберите фото. После нажатия кнопки ниже ваша анкета сразу появится в общем списке, и откроется чат @prometheus_privat.</div>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="submitApplication('form-gentleman-ru', 'gentleman', 'Анкета Джентльмена')">Отправить в @prometheus_privat и опубликовать</button>
+                </div>
+            </div>
+
+            <!-- РУБРИКА: ЗАКРЫТЫЕ ВЕЧЕРИНКИ И СОБЫТИЯ (На фоне 759C2B91-599F-42FB-98B9-A7533B682FB5.png) -->
+            <div class="card card-events">
+                <h2>
+                    <svg class="icon-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 8 L28 8 L26 26 C25.5 31 22 34 18 34 C14 34 10.5 31 10 26 L12 8 Z M17 36 L19 36 L19 50 L25 50 L25 54 L11 54 L11 50 L17 50 Z M36 8 L52 8 L54 26 C53.5 31 50 34 46 34 C42 34 38.5 31 38 26 Z M45 36 L47 36 L47 50 L53 50 L53 54 L39 54 L39 50 L45 50 Z"/>
+                    </svg>
+                    Закрытые вечеринки и события
+                </h2>
+                <p>Анонсы закрытых встреч, частных ужинов и клубных вечеринок для резидентов и приглашенных гостей клуба.</p>
+                
+                <div class="event-item">
+                    <span class="event-badge">📍 Пхукет • Ожидается анонс</span>
+                    <div class="event-title">Prometheus Private Villa & Yacht Gathering</div>
+                    <p class="event-details">Закрытая вечерняя встреча в приватной локации на Пхукете. Живое общение, избранное окружение, строгая конфиденциальность. Вход строго по спискам и предварительному согласованию.</p>
+                </div>
+
+                <button class="btn btn-primary" onclick="contactAdmin('Здравствуйте! Хочу запросить приглашение (RSVP) на закрытую встречу Prometheus Private Villa & Yacht Gathering на Пхукете.')">Запросить приглашение (RSVP)</button>
+                <button class="btn btn-secondary" onclick="contactAdmin('Здравствуйте! Подскажите актуальное расписание закрытых событий клуба Prometheus.')">Узнать расписание событий</button>
+            </div>
+
+            <!-- БЛОК В ФУТЕРЕ: КОНТАКТЫ КЛУБА -->
+            <div class="card card-contact">
+                <div class="founder-profile">
+                    <div class="founder-avatar-wrap">
+                        <img src="prometheus_privat_club_app_icon_1024.png" onerror="this.onerror=null;this.src='prometheus_privat_club_app_icon-_1024.png';" alt="Константин" class="founder-avatar">
+                    </div>
+                    <div class="founder-name">Константин</div>
+                    <span class="founder-role">Founder • Prometheus Privat Club</span>
+                    <span class="founder-handle">@prometheus_privat</span>
+                </div>
+                <p>Все вопросы по вступлению в клуб, личному знакомству, подбору пары и участию в закрытых вечеринках на Пхукете решаются напрямую через официальный Telegram клуба.</p>
+                <button onclick="contactAdmin('Здравствуйте! Пишу вам по поводу вступления в Prometheus Privat Club.')" class="btn btn-tg">
+                    ✈️ Написать в клуб (@prometheus_privat)
+                </button>
+                <a href="https://t.me/Prometheus_privat_bot" target="_blank" class="btn btn-secondary">
+                    🤖 Официальный бот клуба (@Prometheus_privat_bot)
+                </a>
+            </div>
+        </div>
+
+        <!-- АНГЛИЙСКАЯ ВЕРСИЯ -->
+        <div id="content-en" class="lang-section">
+            <a href="https://t.me/prometheus_privat" onclick="contactAdmin('Hello! I am writing from the Prometheus Privat Club Mini App.'); return false;" class="founder-top-bar">
+                <div class="founder-top-left">
+                    <img src="prometheus_privat_club_app_icon_1024.png" onerror="this.onerror=null;this.src='prometheus_privat_club_app_icon-_1024.png';" alt="Konstantin" class="founder-mini-avatar">
+                    <div class="founder-top-text">
+                        <span class="founder-top-name">Konstantin • Founder</span>
+                        <span class="founder-top-role">@prometheus_privat</span>
+                    </div>
+                </div>
+                <span class="founder-top-tg">✈️ Direct Chat</span>
+            </a>
+
+            <div class="card">
+                <p>A private international community built on a simple idea:</p>
+                <p><strong style="color: #fff;">The quality of your environment determines the quality of your life.</strong></p>
+                <p>Prometheus unites entrepreneurs, investors, and accomplished individuals across key locations: <strong style="color: #fff;">Russia, Ukraine, Central Europe (Vienna), Thailand (Phuket & Bangkok), and Bulgaria (Burgas region).</strong></p>
+                <p>Not a mass-market social network.<br>Not another dating platform.<br>Not a traditional business club.</p>
+                <p>A private environment for carefully selected people, meaningful introductions and real relationships with strict privacy protection.</p>
+                <p style="color: #d4af37; margin-bottom: 0; font-weight: 500;">The project is just beginning. More soon.</p>
+            </div>
+
+            <div class="info-badge">
+                👥 In closed database: <strong id="total-members-en">53 members</strong><br>
+                🌍 Hubs: <strong>Russia | Ukraine | Vienna | Phuket | Bangkok | Burgas</strong>
+            </div>
+
+            <!-- Ladies Catalog Grid (EN - IMG_3393.jpeg) -->
+            <div class="card card-catalog-ladies">
+                <h2>
+                    <svg class="icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2a6 6 0 0 0-6 6c0 3.31 2.69 6 6 6s6-2.69 6-6a6 6 0 0 0-6-6zm0 10a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm-1 5v2H9v2h2v2h2v-2h2v-2h-2v-2h-2z"/>
+                    </svg>
+                    Ladies Catalog (Club Base)
+                </h2>
+                <p>Confidential profiles. Faces hidden. Click below to view profiles or submit an application.</p>
+                <span class="locations-tag">📍 Hubs: Russia, Ukraine, Vienna, Phuket, Bangkok, Burgas</span>
+
+                <button class="btn btn-primary" id="btn-ladies-count-en" onclick="toggleCatalog('ladies-list-en')">View Ladies Profiles (12)</button>
+
+                <div id="ladies-list-en" class="catalog-list">
+                    <div class="profile-card" onclick="requestProfileEn('Ladies Profile #01 (Anastasia, 24, Moscow / Vienna)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 24 24"><path d="M12 2a6 6 0 0 0-6 6c0 3.31 2.69 6 6 6s6-2.69 6-6a6 6 0 0 0-6-6zm0 10a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm-1 5v2H9v2h2v2h2v-2h2v-2h-2v-2h-2z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Anastasia • Profile #01</div>
+                            <div class="profile-meta">24 years • Moscow / Vienna</div>
+                            <p class="profile-desc">Goal: serious relationship, financial support, travel.</p>
+                        </div>
+                    </div>
+                    <div class="profile-card" onclick="requestProfileEn('Ladies Profile #02 (Elena, 26, Kyiv / Phuket)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 24 24"><path d="M12 2a6 6 0 0 0-6 6c0 3.31 2.69 6 6 6s6-2.69 6-6a6 6 0 0 0-6-6zm0 10a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm-1 5v2H9v2h2v2h2v-2h2v-2h-2v-2h-2z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Elena • Profile #02</div>
+                            <div class="profile-meta">26 years • Kyiv / Phuket</div>
+                            <p class="profile-desc">Goal: family, full support, yachting.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-secondary" onclick="toggleForm('form-lady-en')" style="margin-top: 10px;">Submit Resident Application</button>
+
+                <div id="form-lady-en" class="apply-form">
+                    <h3 style="color: #d4af37; font-size: 14px; margin-top: 0; margin-bottom: 12px;">✨ Resident Application (Lady)</h3>
+                    <div class="form-group"><label>1. Name & Age:</label><input type="text" class="form-control" name="name_age" placeholder="Anna, 24"></div>
+                    <div class="form-group"><label>2. City / Hub:</label><input type="text" class="form-control" name="city" placeholder="Moscow, Phuket, Vienna..."></div>
+                    <div class="form-group"><label>3. Goals:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Serious relationship"> Serious relationship</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Financial support"> Financial support</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Travel together"> Travel together</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Casual / Intimate meetings"> Casual / Intimate meetings</label>
+                        </div>
+                    </div>
+                    <div class="form-group"><label>4. Desired Partner Income (EUR):</label><input type="text" class="form-control" placeholder="e.g., from 10,000€ / month"></div>
+                    <div class="form-group"><label>5. Body Type:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Curvy"> Curvy</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Plump / Soft"> Plump / Soft</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Athletic / Slim"> Athletic / Slim</label>
+                        </div>
+                    </div>
+                    <div class="form-group"><label>6. Preferred Contact Method:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Telegram"> Telegram</label>
+                            <label class="checkbox-label"><input type="checkbox" value="WhatsApp"> WhatsApp</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Viber"> Viber</label>
+                        </div>
+                    </div>
+                    <div class="form-group"><label>7. Phone Number or @username:</label><input type="tel" class="form-control" name="contact" placeholder="+66 / +43 ... or @username"></div>
+                    <div class="form-group"><label>8. Upload Photos (up to 3):</label><input type="file" class="form-control" accept="image/*" multiple></div>
+                    <button class="btn btn-primary" onclick="submitApplication('form-lady-en', 'lady', 'Lady Application (EN)')">Send to @prometheus_privat & Publish</button>
+                </div>
+            </div>
+
+            <!-- Gentlemen Catalog (EN - IMG_3392.jpeg) -->
+            <div class="card card-catalog-gents">
+                <h2>
+                    <svg class="icon-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/>
+                    </svg>
+                    Gentlemen Catalog (Businessmen)
+                </h2>
+                <p>Closed database of entrepreneurs and investors. Silhouettes without faces, status & goals.</p>
+                <span class="locations-tag">📍 Hubs: Russia, Ukraine, Vienna, Phuket, Bangkok, Burgas</span>
+
+                <button class="btn btn-primary" id="btn-gentlemen-count-en" onclick="toggleCatalog('gentlemen-list-en')">View Gentlemen Profiles (11)</button>
+
+                <div id="gentlemen-list-en" class="catalog-list">
+                    <div class="profile-card" onclick="requestProfileEn('Gentlemen Profile #01 (Alexander, 38, Phuket / Moscow)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Alexander • Profile #01</div>
+                            <div class="profile-meta">38 years • Phuket / Moscow</div>
+                            <p class="profile-desc">Industry: real estate, IT. Looking for companion for Bangkok/Phuket trip (1-2 weeks).</p>
+                        </div>
+                    </div>
+                    <div class="profile-card new-added" onclick="requestProfileEn('Gentlemen Profile #11 (Anton, Phuket / Bangkok)')">
+                        <div class="profile-avatar-box"><svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg></div>
+                        <div class="profile-info">
+                            <div class="profile-title">Anton • Profile #11</div>
+                            <div class="profile-meta">Club Resident • Phuket / Bangkok</div>
+                            <p class="profile-desc">Business owner. No children. Format: short-term or trip companion (Bangkok, Phuket 1-2 weeks). Preference: Curvy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-secondary" onclick="toggleForm('form-gentleman-en')" style="margin-top: 10px;">Fill Out Profile</button>
+
+                <div id="form-gentleman-en" class="apply-form">
+                    <h3 style="color: #d4af37; font-size: 14px; margin-top: 0; margin-bottom: 12px;">💼 Resident Application (Gentleman)</h3>
+                    <div class="form-group"><label>1. Name & Age:</label><input type="text" class="form-control" name="name_age" placeholder="Anton, 38"></div>
+                    <div class="form-group"><label>2. City / Hub:</label><input type="text" class="form-control" name="city" placeholder="Phuket, Bangkok, Vienna..."></div>
+                    <div class="form-group"><label>3. Meeting Format:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Short-term / One night"> Short-term / One night</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Long-term companion"> Long-term companion</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Trip companion (1-2 weeks)"> Trip / Event companion (Bangkok, Phuket 1-2 weeks)</label>
+                        </div>
+                    </div>
+                    <div class="form-group"><label>4. Body Type Preference:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Curvy"> Curvy</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Plump / Soft"> Plump / Soft</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Athletic / Slim"> Athletic / Slim</label>
+                        </div>
+                    </div>
+                    <div class="form-group"><label>5. Preferred Contact Method:</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label"><input type="checkbox" value="Telegram"> Telegram</label>
+                            <label class="checkbox-label"><input type="checkbox" value="WhatsApp"> WhatsApp</label>
+                            <label class="checkbox-label"><input type="checkbox" value="Viber"> Viber</label>
+                        </div>
+                    </div>
+                    <div class="form-group"><label>6. Your Phone Number or @username:</label><input type="tel" class="form-control" name="contact" placeholder="+66 / +43 ... or @username"></div>
+                    <div class="form-group"><label>7. Upload Photos (up to 3):</label><input type="file" class="form-control" accept="image/*" multiple></div>
+                    <button class="btn btn-primary" onclick="submitApplication('form-gentleman-en', 'gentleman', 'Gentleman Application (EN)')">Send to @prometheus_privat & Publish</button>
+                </div>
+            </div>
+
+            <!-- SECTION: PRIVATE PARTIES & EVENTS (EN - 759C2B91-599F-42FB-98B9-A7533B682FB5.png) -->
+            <div class="card card-events">
+                <h2>
+                    <svg class="icon-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 8 L28 8 L26 26 C25.5 31 22 34 18 34 C14 34 10.5 31 10 26 L12 8 Z M17 36 L19 36 L19 50 L25 50 L25 54 L11 54 L11 50 L17 50 Z M36 8 L52 8 L54 26 C53.5 31 50 34 46 34 C42 34 38.5 31 38 26 Z M45 36 L47 36 L47 50 L53 50 L53 54 L39 54 L39 50 L45 50 Z"/>
+                    </svg>
+                    Private Parties & Events
+                </h2>
+                <p>Announcements of exclusive gatherings, private dinners, and club parties for residents and invited guests.</p>
+                
+                <div class="event-item">
+                    <span class="event-badge">📍 Phuket • Upcoming</span>
+                    <div class="event-title">Prometheus Private Villa & Yacht Gathering</div>
+                    <p class="event-details">An exclusive evening gathering at a private location in Phuket. Meaningful networking, curated guests, and strict privacy. Entry strictly by guest list and prior approval.</p>
+                </div>
+
+                <button class="btn btn-primary" onclick="contactAdmin('Hello! I would like to request an RSVP invitation for the Prometheus Private Villa & Yacht Gathering in Phuket.')">Request Invitation (RSVP)</button>
+                <button class="btn btn-secondary" onclick="contactAdmin('Hello! Please share the upcoming schedule of Prometheus Club events.')">View Upcoming Schedule</button>
+            </div>
+
+            <!-- FOOTER SECTION: CLUB CONTACT -->
+            <div class="card card-contact">
+                <div class="founder-profile">
+                    <div class="founder-avatar-wrap">
+                        <img src="prometheus_privat_club_app_icon_1024.png" onerror="this.onerror=null;this.src='prometheus_privat_club_app_icon-_1024.png';" alt="Konstantin" class="founder-avatar">
+                    </div>
+                    <div class="founder-name">Konstantin</div>
+                    <span class="founder-role">Founder • Prometheus Privat Club</span>
+                    <span class="founder-handle">@prometheus_privat</span>
+                </div>
+                <p>All inquiries regarding club membership, personal introductions, matchmaking, and private events in Phuket are handled directly via the official club Telegram.</p>
+                <button onclick="contactAdmin('Hello! I am contacting you regarding membership in Prometheus Privat Club.')" class="btn btn-tg">
+                    ✈️ Message Club (@prometheus_privat)
+                </button>
+                <a href="https://t.me/Prometheus_privat_bot" target="_blank" class="btn btn-secondary">
+                    🤖 Official Club Bot (@Prometheus_privat_bot)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Единый официальный Telegram-аккаунт для получения всех анкет и сообщений
+        const ADMIN_TG_USERNAME = 'prometheus_privat';
+        const STORAGE_KEY_PROFILES = 'prometheus_custom_profiles_v1';
+
+        const LADY_SVG = `<svg viewBox="0 0 24 24"><path d="M12 2a6 6 0 0 0-6 6c0 3.31 2.69 6 6 6s6-2.69 6-6a6 6 0 0 0-6-6zm0 10a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm-1 5v2H9v2h2v2h2v-2h2v-2h-2v-2h-2z"/></svg>`;
+        const GENT_SVG = `<svg viewBox="0 0 64 64" style="width:28px;height:28px;fill:#d4af37;"><path d="M32 6 C25.5 6 21 11 21 17.5 C21 22.5 24 26.8 27.5 28.5 C17.5 30.5 11 38 10 49 L10 58 L54 58 L54 49 C53 38 46.5 30.5 36.5 28.5 C40 26.8 43 22.5 43 17.5 C43 11 38.5 6 32 6 Z M28 31 L32 42 L36 31 L39 33 L32 51 L25 33 L28 31 Z"/></svg>`;
+
+        function toggleCatalog(catalogId) {
+            const cat = document.getElementById(catalogId);
+            if (cat) {
+                cat.classList.toggle('active');
+            }
+        }
+
+        function toggleForm(formId) {
+            const form = document.getElementById(formId);
+            if (form) {
+                form.classList.toggle('active');
+            }
+        }
+
+        function requestProfile(profileName) {
+            const msg = `Здравствуйте! Меня заинтересовала ${profileName} в закрытой базе Prometheus Privat Club. Как мы можем организовать знакомство?`;
+            contactAdmin(msg);
+        }
+
+        function requestProfileEn(profileName) {
+            const msg = `Hello! I am interested in ${profileName} from the Prometheus Privat Club database. How can we arrange an introduction?`;
+            contactAdmin(msg);
+        }
+
+        function createProfileCardElement(item, isEn) {
+            const card = document.createElement('div');
+            card.className = 'profile-card new-added';
+            const roleLabel = isEn
+                ? (item.role === 'lady' ? 'Ladies Profile' : 'Gentlemen Profile')
+                : (item.role === 'lady' ? 'Анкета Леди' : 'Анкета Джентльмена');
+            const titleWord = isEn ? 'Profile' : 'Анкета';
+
+            card.onclick = function() {
+                if (isEn) {
+                    requestProfileEn(`${roleLabel} #${item.numStr} (${item.name}, ${item.meta})`);
+                } else {
+                    requestProfile(`${roleLabel} #${item.numStr} (${item.name}, ${item.meta})`);
+                }
+            };
+
+            const avatarSvg = item.role === 'lady' ? LADY_SVG : GENT_SVG;
+
+            card.innerHTML = `
+                <div class="profile-avatar-box">${avatarSvg}</div>
+                <div class="profile-info">
+                    <div class="profile-title">${item.name} • ${titleWord} #${item.numStr}</div>
+                    <div class="profile-meta">${item.meta}</div>
+                    <p class="profile-desc">${item.desc}</p>
+                </div>
+            `;
+            return card;
+        }
+
+        function renderSavedProfiles() {
+            let saved = [];
+            try {
+                saved = JSON.parse(localStorage.getItem(STORAGE_KEY_PROFILES) || '[]');
+            } catch (e) {
+                saved = [];
+            }
+
+            const ladiesListRu = document.getElementById('ladies-list-ru');
+            const gentsListRu = document.getElementById('gentlemen-list-ru');
+            const ladiesListEn = document.getElementById('ladies-list-en');
+            const gentsListEn = document.getElementById('gentlemen-list-en');
+
+            document.querySelectorAll('.dynamic-profile-card').forEach(el => el.remove());
+
+            let baseLadies = 12;
+            let baseGents = 11;
+
+            saved.forEach(item => {
+                const cardRu = createProfileCardElement(item, false);
+                cardRu.classList.add('dynamic-profile-card');
+
+                const cardEn = createProfileCardElement(item, true);
+                cardEn.classList.add('dynamic-profile-card');
+
+                if (item.role === 'lady') {
+                    if (ladiesListRu) ladiesListRu.appendChild(cardRu);
+                    if (ladiesListEn) ladiesListEn.appendChild(cardEn);
+                    baseLadies++;
+                } else if (item.role === 'gentleman') {
+                    if (gentsListRu) gentsListRu.appendChild(cardRu);
+                    if (gentsListEn) gentsListEn.appendChild(cardEn);
+                    baseGents++;
+                }
+            });
+
+            const totalMembers = 53 + saved.length;
+
+            const btnLadiesRu = document.getElementById('btn-ladies-count-ru');
+            const btnGentsRu = document.getElementById('btn-gentlemen-count-ru');
+            const totalRu = document.getElementById('total-members-ru');
+
+            const btnLadiesEn = document.getElementById('btn-ladies-count-en');
+            const btnGentsEn = document.getElementById('btn-gentlemen-count-en');
+            const totalEn = document.getElementById('total-members-en');
+
+            if (btnLadiesRu) btnLadiesRu.innerText = `Смотреть анкеты девушек (${baseLadies})`;
+            if (btnGentsRu) btnGentsRu.innerText = `Смотреть анкеты мужчин (${baseGents})`;
+            if (totalRu) totalRu.innerText = `${totalMembers} участника`;
+
+            if (btnLadiesEn) btnLadiesEn.innerText = `View Ladies Profiles (${baseLadies})`;
+            if (btnGentsEn) btnGentsEn.innerText = `View Gentlemen Profiles (${baseGents})`;
+            if (totalEn) totalEn.innerText = `${totalMembers} members`;
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderSavedProfiles();
+        });
+
+        function submitApplication(formId, role, formTitle) {
+            const form = document.getElementById(formId);
+            if (!form) return;
+
+            let summary = `🔥 НОВАЯ ЗАЯВКА В КЛУБ (@${ADMIN_TG_USERNAME}): ${formTitle}\n`;
+            summary += `──────────────────\n`;
+
+            let rawNameAge = '';
+            let rawCity = '';
+            let allCheckedValues = [];
+
+            const nameInput = form.querySelector('input[name="name_age"]');
+            const cityInput = form.querySelector('input[name="city"]');
+            if (nameInput && nameInput.value.trim()) rawNameAge = nameInput.value.trim();
+            if (cityInput && cityInput.value.trim()) rawCity = cityInput.value.trim();
+
+            const groups = form.querySelectorAll('.form-group');
+            groups.forEach(group => {
+                const labelEl = group.querySelector('label');
+                if (!labelEl) return;
+                const questionTitle = labelEl.innerText.trim();
+
+                let answers = [];
+
+                const textInputs = group.querySelectorAll('input[type="text"], input[type="tel"], textarea');
+                textInputs.forEach(input => {
+                    if (input.value && input.value.trim() !== '') {
+                        answers.push(input.value.trim());
+                    }
+                });
+
+                const checkedBoxes = group.querySelectorAll('input[type="checkbox"]:checked');
+                checkedBoxes.forEach(cb => {
+                    const cbText = cb.parentElement ? cb.parentElement.innerText.trim() : cb.value;
+                    answers.push(`✅ ${cbText}`);
+                    allCheckedValues.push(cbText);
+                });
+
+                const fileInput = group.querySelector('input[type="file"]');
+                if (fileInput && fileInput.files && fileInput.files.length > 0) {
+                    answers.push(`📸 Выбрано фото: ${fileInput.files.length} шт. (прикреплю следующим сообщением)`);
+                }
+
+                if (answers.length > 0) {
+                    summary += `\n🔸 ${questionTitle}\n${answers.join('\n')}\n`;
+                }
+            });
+
+            if (summary.indexOf('🔸') === -1) {
+                alert('Пожалуйста, заполните хотя бы имя, параметры и ваш контакт для связи.');
+                return;
+            }
+
+            let saved = [];
+            try {
+                saved = JSON.parse(localStorage.getItem(STORAGE_KEY_PROFILES) || '[]');
+            } catch (e) {
+                saved = [];
+            }
+
+            const existingRoleCount = saved.filter(i => i.role === role).length;
+            const nextNumber = (role === 'lady' ? 13 : 12) + existingRoleCount;
+            const numStr = nextNumber < 10 ? '0' + nextNumber : '' + nextNumber;
+
+            let displayName = rawNameAge || (role === 'lady' ? 'Резидентка' : 'Резидент');
+            let displayAge = '';
+            if (rawNameAge.includes(',')) {
+                const parts = rawNameAge.split(',');
+                displayName = parts[0].trim();
+                displayAge = parts.slice(1).join(',').trim();
+                if (/^\d+$/.test(displayAge)) displayAge += ' лет';
+            }
+
+            let metaParts = [];
+            if (displayAge) metaParts.push(displayAge);
+            if (rawCity) metaParts.push(rawCity);
+            const metaText = metaParts.length > 0 ? metaParts.join(' • ') : 'Резидент клуба • Новая анкета';
+
+            const descText = allCheckedValues.length > 0
+                ? 'Выбрано: ' + allCheckedValues.slice(0, 5).join(', ') + '.'
+                : 'Новая анкета резидента клуба.';
+
+            const newProfileItem = {
+                role: role,
+                numStr: numStr,
+                name: displayName,
+                meta: metaText,
+                desc: descText
+            };
+
+            saved.push(newProfileItem);
+            try {
+                localStorage.setItem(STORAGE_KEY_PROFILES, JSON.stringify(saved));
+            } catch (e) {}
+
+            renderSavedProfiles();
+
+            const isEnForm = formId.endsWith('-en');
+            const targetCatalogId = isEnForm
+                ? (role === 'lady' ? 'ladies-list-en' : 'gentlemen-list-en')
+                : (role === 'lady' ? 'ladies-list-ru' : 'gentlemen-list-ru');
+            const targetCatalog = document.getElementById(targetCatalogId);
+            if (targetCatalog && !targetCatalog.classList.contains('active')) {
+                targetCatalog.classList.add('active');
+            }
+
+            form.classList.remove('active');
+            contactAdmin(summary);
+        }
+
+        function contactAdmin(customText) {
+            let url = 'https://t.me/' + ADMIN_TG_USERNAME;
+            if (customText) {
+                url += '?text=' + encodeURIComponent(customText);
+            }
+            if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.openTelegramLink) {
+                window.Telegram.WebApp.openTelegramLink(url);
+            } else {
+                window.open(url, '_blank');
+            }
+        }
+
+        function setLang(lang) {
+            document.getElementById('content-ru').classList.toggle('active', lang === 'ru');
+            document.getElementById('content-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        }
+    </script>
+</body>
+</html>
